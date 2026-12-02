@@ -12,6 +12,7 @@
     "ascend-cann900": {
       "auto_select": false
     },
+    "evas-epoch100": {},
     "hygon": {},
     "iluvatar": {
       "tests_allow": [
